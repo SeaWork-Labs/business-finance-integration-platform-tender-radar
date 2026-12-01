@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "业财一体化平台招投标商机雷达"
+display_name_en: "Business-Finance Integration Platform Tender Radar"
+short_description: "业财一体化平台招中标首页快查，核验业务财务贯通、凭证核算与接口集成"
+description: "查询业财一体化平台的新建、升级改造、信创适配、运维、集成实施与模块采购，以及业务单据到凭证、合同采购销售项目与财务贯通、财务中台与共享服务、结算成本与经营分析、主数据与接口集成、数据迁移及相关中标线索。默认全国近30天第1页，按需核验建设性质与平台范围、业务流程与单据口径、凭证生成与核算规则、组织权限与单点登录、接口与数据迁移、等保密评与信创适配、实施周期验收、供应商资质业绩及价格构成；区分平台新建、升级改造、运维、集成实施、模块采购与采购意向，不把财务管理系统单品、电子发票平台、智能税务管理系统、审计与资产评估服务、工会财务或造船成本核算系统、OA协同办公、统一身份认证、ERP或HR整体、纯数据中台与主数据治理、政务信息化总包及办公设备默认归入。分析默认近6个月并披露样本边界，不把关键词命中当确定可投商机。"
+default_prompt: "使用 $business-finance-integration-platform-tender-radar 查询业财一体化平台招投标商机，默认全国近30天第1页，按需核验业务财务贯通、凭证核算与接口集成。"
+examples_zh:
+- "查询浙江近30天业财一体化平台招投标商机，先展示第1页，按新建、升级改造、运维与业务财务贯通模块分类。"
+- "核验我提供的业财一体化平台采购公告，整理建设性质与平台范围、业务流程与单据口径、凭证生成与核算规则、结算成本与经营分析、组织权限与接口集成、数据迁移、等保信创、实施周期验收与资质业绩。"
+- "分析业财一体化平台招中标情况，未指定时间时默认近6个月，区分新建、升级改造、运维、集成实施与模块采购，并说明样本覆盖与金额可比性限制。"
+examples_en:
+- "Find business-finance integration platform tender opportunities in Zhejiang from the past 30 days, starting with page one and grouping new builds, upgrades, operations and business-to-finance modules."
+- "Check my business-finance integration platform procurement notice for build type, platform scope, process and document rules, voucher generation and accounting, settlement, costing and analytics, permissions, APIs, data migration, compliance, schedule, acceptance and supplier qualifications."
+- "Analyze business-finance integration platform tenders and awards, defaulting to the past six calendar months when unspecified, separating new builds, upgrades, operations, integration and module purchases while disclosing sample and amount-comparability limits."
+interface:
+  display_name: "业财一体化平台招投标商机雷达"
+  short_description: "业财一体化平台招中标首页快查，核验业务财务贯通、凭证核算与接口集成"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $business-finance-integration-platform-tender-radar 查询业财一体化平台招投标商机，默认全国近30天第1页，按需核验业务财务贯通、凭证核算与接口集成。"
